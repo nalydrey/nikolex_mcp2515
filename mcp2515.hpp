@@ -7,8 +7,8 @@
 
 #pragma once
 
-#include "queue.hpp"
-#include "interfaces/receive_transmitter.hpp"
+#include "../utils/queue.hpp"
+#include "../interfaces/receive_transmitter.hpp"
 
 
 
